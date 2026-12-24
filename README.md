@@ -94,7 +94,8 @@ JavaScript helpers are bundled, with no JavaScript runtime dependencies.
 | Linux glibc | x64          | `@leonsilicon/napi-poppler-linux-x64-gnu`   |
 | Windows     | x64          | `@leonsilicon/napi-poppler-win32-x64-msvc`  |
 
-GitHub Actions builds and tests each target natively. Linux uses the standard
+GitHub Actions builds and tests each target natively, on pull requests, on version tags
+and by hand, never on a push to `main`. Linux uses the standard
 system C/C++ runtime (Ubuntu 22.04 for x64, Ubuntu 24.04 for ARM64); Windows
 uses the standard MSVC runtime. macOS builds target macOS 11+ on Apple Silicon. Intel macOS, musl, Windows
 ARM64, 32-bit platforms, and browsers are not configured.
